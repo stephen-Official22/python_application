@@ -1,0 +1,35 @@
+questions = ("what is the sharpest material on earth?: ",
+            "which of the only body part that never grow from birth?: ",
+            "which country is both a continent and  an island?: ",
+            "what is the only metal that is liquid at room temperature?: ",
+            "what is the red planet?: ")
+
+            
+options = (("A. ROCK","B. STONE","C. Diamond","D. HAMMER"),
+("A. NOSE","B. EYE","C. EAR","D. TEETH"),
+("A. NIGERIA ","B. U.S.A ","C. australia","D.CANADA"),
+("A.IRON ","B. MERCURRY","C. ACID ","D. BASE"),
+("A. MARS","B. JUPITAL","C.VENUS","D.PLUTO"))
+
+anwers = ("C"),("B"),("C"),("B"),("A")
+
+guesses = []
+scores = 0
+questions_num = 0
+
+for question in questions :
+     print("===========================")
+     print (question)
+     
+     for option in options[questions_num]:
+       print(option)
+     questions_num += 1
+
+guess = input("enter (A,B,C,D): ").upper()
+guesses.append(guess)
+if guess == anwers[questions_num]:
+     scores +=1
+     print ("correct")
+else:
+    print("incorrect")
+    print(f"{anwers[questions_num]}is the correct answer")
